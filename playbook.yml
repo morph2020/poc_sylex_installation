@@ -1,0 +1,6 @@
+---
+- name: Test playbook
+  hosts: "{{ target_group }}"
+  gather_facts: no
+  roles:
+    - morph2020.extractor
